@@ -1,0 +1,222 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #2c1c17,
+        #684a38,
+        #2b1b16
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+.heading {
+    color: #e8cba8;
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #d3b99d;
+    font-style: italic;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.letter-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.letter {
+    background:
+        linear-gradient(
+            rgba(255,250,230,0.3),
+            rgba(255,250,230,0.3)
+        ),
+        #ead9b9;
+
+    width: 430px;
+    min-height: 500px;
+    padding: 40px 35px;
+
+    position: relative;
+
+    color: #654b38;
+
+    box-shadow: 0 15px 35px #0007;
+
+    border: 1px solid #c6a77d;
+
+    text-align: left;
+
+    transform: rotate(-1deg);
+}
+
+.letter::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid #c7a780;
+    pointer-events: none;
+}
+
+.date {
+    text-align: right;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #754b37;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 1.9;
+    position: relative;
+    z-index: 1;
+}
+
+.divider {
+    text-align: center;
+    color: #a77c57;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 29px;
+    text-align: right;
+    margin-top: 25px;
+    color: #754b37;
+}
+
+.flower {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.flower img {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 12px #0007);
+}
+
+.flower-caption {
+    color: #e8cba8;
+    font-family: 'Great Vibes', cursive;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+/* MUSIC BUTTON */
+
+.music-button {
+    margin-top: 35px;
+    padding: 12px 28px;
+
+    background: transparent;
+    color: #e8cba8;
+
+    border: 1px solid #c9a77e;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.music-button:hover {
+    background: #c9a77e;
+    color: #302019;
+}
+
+.footer {
+    color: #d3b99d;
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .heading {
+        font-size: 35px;
+    }
+
+    .letter-area {
+        flex-direction: column-reverse;
+        gap: 15px;
+    }
+
+    .letter {
+        width: 100%;
+        max-width: 430px;
+        min-height: 480px;
+        padding: 40px 35px;
+        transform: rotate(0deg);
+    }
+
+    .flower {
+        width: 120px;
+    }
+
+    .flower img {
+        width: 115px;
+    }
+
+    .flower-caption {
+        font-size: 25px;
+    }
+}
